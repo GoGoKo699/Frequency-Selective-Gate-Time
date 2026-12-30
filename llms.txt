@@ -1,0 +1,10 @@
+# Time to flip one spin without disturbing its neighbors
+
+> At fixed spacing Δ and global half-diamond tolerance ε, an exact resonant flip under bounded amplitude and bounded variation per unit time takes asymptotically π² ln N/(4Δ arcsin ε) without spectator phase compensation.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — Which small spectator errors add coherently?
+- [Learning route](learning/README.md) — How does a common pulse act on each transition?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
