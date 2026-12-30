@@ -19,6 +19,12 @@ Read the [proof and references](science/result.md) or follow the [30 learning mi
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Selective control with gain correction
+
+The leading logarithmic time coefficient for a gain-corrected resonant flip is the squared minimum robust area divided by 4Δ arcsin ε. The gain constraint applies to the resonant propagator.
+
+[Derivation](science/robust-selectivity.md) · [Quantum-Gain-Robust-Speed-Limits](https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

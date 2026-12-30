@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compare the verification script’s population and coherent errors.
 
+**Application.** Compare the sum of spectator eigenangles with the energy of a smooth stretched pulse. [Check the argument](../science/robust-selectivity.md).
+
 [Return to the result](../README.md)
+
+## Selective control with gain correction
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§1.1.2–1.1.3 and 3.3.1–3.3.3. Compare the sum of spectator eigenangles with the energy of a smooth stretched pulse. Then follow the [joint argument](../science/robust-selectivity.md).
